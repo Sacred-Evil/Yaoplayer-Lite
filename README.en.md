@@ -1,16 +1,30 @@
 <div align="center">
 
-<h1>YaoPlayer <small>(formerly mpv-Yaozhi)</small></h1>
+<h1>YaoPlayer <small>Lite</small></h1>
 
 <p><a href="README.md" lang="zh-CN">简体中文</a> | <strong>English</strong></p>
 
 <p>
-  <a href="https://github.com/Yaozhil/mpv-Yaozhi/releases/latest"><img src="https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-0078D4?logo=windows11&amp;logoColor=white" alt="Platform: Windows 10 / 11" height="20"></a>
-  <a href="https://github.com/Yaozhil/mpv-Yaozhi/releases/latest"><img src="https://img.shields.io/badge/Architecture-x86--64-4C8BF5" alt="Architecture: x86-64" height="20"></a>
+  <a href="https://github.com/Sacred-Evil/mpv-Yaozhi-Lite/releases"><img src="https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-0078D4?logo=windows11&amp;logoColor=white" alt="Platform: Windows 10 / 11" height="20"></a>
+  <a href="https://github.com/Sacred-Evil/mpv-Yaozhi-Lite/releases"><img src="https://img.shields.io/badge/Architecture-x86--64-4C8BF5" alt="Architecture: x86-64" height="20"></a>
   <a href="https://github.com/mpv-player/mpv"><img src="https://img.shields.io/badge/mpv-Custom%20Build-691B9A?logo=mpv&amp;logoColor=white" alt="mpv: Custom Build" height="20"></a>
   <a href="#core-features"><img src="https://img.shields.io/badge/Core-Yaozhi%20Custom-7C3AED" alt="Core: Yaozhi Custom" height="20"></a>
   <a href="#sources-and-license"><img src="https://img.shields.io/badge/License-See%20details-2EA44F" alt="License: See details" height="20"></a>
 </p>
+
+<h1>Optimized Features</h1>
+
+### Reduced Size, Single Client
+
+### Memory Monitoring, Prevent Memory Leaks
+
+### Bookmark Management, Prevent Bloating
+
+### Automatic Shader Cleanup
+
+### All Other Original Features Retained
+
+<h1>The Following Is an Introduction to the Original Features</h1>
 
 ### Make every playback worth looking forward to
 
@@ -19,7 +33,7 @@
 A ready-to-use Windows media player with picture enhancement, immersive audio and straightforward controls for browsing everything from disc images to online series
 
 <p>
-  <a href="https://github.com/Yaozhil/mpv-Yaozhi/releases/latest"><img src="docs/images/download-player-en.svg" alt="Download YaoPlayer" width="200"></a> &nbsp;·&nbsp;
+  <a href="https://github.com/Sacred-Evil/mpv-Yaozhi-Lite/releases"><img src="docs/images/download-player-en.svg" alt="Download YaoPlayer" width="200"></a> &nbsp;·&nbsp;
   <a href="https://github.com/Yaozhil/mpv-Yaozhi/releases/tag/mpv-Yaozhi-%E8%B6%85%E5%88%86%E8%A1%A5%E5%B8%A7%E5%AE%8C%E6%95%B4%E4%BE%9D%E8%B5%96%E5%8C%85"><img src="docs/images/download-visionpack-en.svg" alt="Download the complete upscaling and interpolation add-on" width="280"></a>
 </p>
 
