@@ -1,18 +1,41 @@
 <div align="center">
 
-<h1>YaoPlayer <small>（原 mpv-Yaozhi）</small></h1>
+<h1>YaoPlayer <small>Lite</small></h1>
 
 <p><strong>简体中文</strong>  |  <a href="README.en.md" lang="en">English</a></p>
 
 <p>
-  <a href="https://github.com/Yaozhil/mpv-Yaozhi/releases/latest"><img src="https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-0078D4?logo=windows11&amp;logoColor=white" alt="Platform: Windows 10 / 11" height="20"></a>
-  <a href="https://github.com/Yaozhil/mpv-Yaozhi/releases/latest"><img src="https://img.shields.io/badge/Architecture-x86--64-4C8BF5" alt="Architecture: x86-64" height="20"></a>
+  <a href="https://github.com/Sacred-Evil/mpv-Yaozhi-Lite/releases"><img src="https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-0078D4?logo=windows11&amp;logoColor=white" alt="Platform: Windows 10 / 11" height="20"></a>
+  <a href="https://github.com/Sacred-Evil/mpv-Yaozhi-Lite/releases"><img src="https://img.shields.io/badge/Architecture-x86--64-4C8BF5" alt="Architecture: x86-64" height="20"></a>
   <a href="https://github.com/mpv-player/mpv"><img src="https://img.shields.io/badge/mpv-Custom%20Build-691B9A?logo=mpv&amp;logoColor=white" alt="mpv: Custom Build" height="20"></a>
   <a href="#核心能力一览"><img src="https://img.shields.io/badge/Core-Yaozhi%20Custom-7C3AED" alt="Core: Yaozhi Custom" height="20"></a>
   <a href="#来源与许可"><img src="https://img.shields.io/badge/License-See%20details-2EA44F" alt="License: See details" height="20"></a>
 </p>
 
-### 让每一次播放，都值得期待
+<h1>优化内容</h1>
+
+### 精简体积，单一客户端
+
+### 内存监视，避免内存泄漏
+
+### 管理书签，避免体积膨胀
+
+### 着色器自动清理
+
+
+### 其余原版功能全部保留
+
+<h1>以下是原版功能介绍</h1>
+
+
+
+
+
+
+
+
+
+
 
 **Dolby Vision / HDR · 蓝光原盘菜单 · 沉浸声 · AI 超分补帧**
 
@@ -21,7 +44,7 @@
 <br>
 
 <p>
-<a href="https://github.com/Yaozhil/mpv-Yaozhi/releases/latest"><img src="docs/images/download-player.svg" alt="下载播放器" width="200"></a> &nbsp; <a href="https://github.com/Yaozhil/mpv-Yaozhi/releases/tag/mpv-Yaozhi-%E8%B6%85%E5%88%86%E8%A1%A5%E5%B8%A7%E5%AE%8C%E6%95%B4%E4%BE%9D%E8%B5%96%E5%8C%85"><img src="docs/images/download-visionpack.svg" alt="下载超分补帧完整依赖包" width="280"></a>
+<a href="https://github.com/Sacred-Evil/mpv-Yaozhi-Lite/releases"><img src="docs/images/download-player.svg" alt="下载播放器" width="200"></a> &nbsp; <a href="https://github.com/Yaozhil/mpv-Yaozhi/releases/tag/mpv-Yaozhi-%E8%B6%85%E5%88%86%E8%A1%A5%E5%B8%A7%E5%AE%8C%E6%95%B4%E4%BE%9D%E8%B5%96%E5%8C%85"><img src="docs/images/download-visionpack.svg" alt="下载超分补帧完整依赖包" width="280"></a>
 </p>
 
 <br>
