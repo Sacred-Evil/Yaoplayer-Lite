@@ -1,11 +1,11 @@
 <div align="center">
 
-<h1>YaoPlayer <small>（原 mpv-Yaozhi）</small></h1>
+<h1>YaoPlayer-Lite</h1>
 
 <p><strong>简体中文</strong>  |  <a href="README.en.md" lang="en">English</a></p>
 
 <p>
-  <a href="https://github.com/Yaozhil/mpv-Yaozhi/releases/latest"><img src="https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-0078D4?logo=windows11&amp;logoColor=white" alt="Platform: Windows 10 / 11" height="20"></a>
+  <a href="https://github.com/Sacred-Evil/mpv-Yaozhi-Lite/releases"><img src="https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-0078D4?logo=windows11&amp;logoColor=white" alt="Platform: Windows 10 / 11" height="20"></a>
   <a href="https://github.com/Yaozhil/mpv-Yaozhi/releases/latest"><img src="https://img.shields.io/badge/Architecture-x86--64-4C8BF5" alt="Architecture: x86-64" height="20"></a>
   <a href="https://github.com/mpv-player/mpv"><img src="https://img.shields.io/badge/mpv-Custom%20Build-691B9A?logo=mpv&amp;logoColor=white" alt="mpv: Custom Build" height="20"></a>
   <a href="#核心能力一览"><img src="https://img.shields.io/badge/Core-Yaozhi%20Custom-7C3AED" alt="Core: Yaozhi Custom" height="20"></a>
@@ -13,6 +13,10 @@
 </p>
 
 ### 让每一次播放，都值得期待
+<h1>优化内容</h1>
+### 精简体积，单一播放器
+### 内存监视，避免内存泄漏
+### 管理书签，避免体积膨胀
 
 **Dolby Vision / HDR · 蓝光原盘菜单 · 沉浸声 · AI 超分补帧**
 
